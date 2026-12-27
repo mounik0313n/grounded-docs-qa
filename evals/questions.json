@@ -1,0 +1,20 @@
+[
+  {"id": "hb-vacation", "question": "How many vacation days per year do full-time employees get?", "expected_source": "kestrel_employee_handbook.md", "must_contain": ["24"]},
+  {"id": "hb-stipend", "question": "How much is the home office stipend for new hires?", "expected_source": "kestrel_employee_handbook.md", "must_contain": ["600"]},
+  {"id": "hb-carryover", "question": "Can I carry unused vacation days over into next year?", "expected_source": "kestrel_employee_handbook.md", "must_contain": ["5"]},
+  {"id": "hb-parental", "question": "How long is paid parental leave for a secondary caregiver?", "expected_source": "kestrel_employee_handbook.md", "must_contain": ["8 weeks"]},
+  {"id": "faq-sso", "question": "Which plan do I need for single sign-on?", "expected_source": "tidewater_sync_faq.md", "must_contain": ["Enterprise"]},
+  {"id": "faq-versions", "question": "How long are old file versions kept on the Team plan?", "expected_source": "tidewater_sync_faq.md", "must_contain": ["180"]},
+  {"id": "faq-offline-conflict", "question": "What happens if two people edit the same file while offline?", "expected_source": "tidewater_sync_faq.md", "must_contain": ["both copies"]},
+  {"id": "faq-sla-credit", "question": "What service credit do Enterprise customers get when uptime falls below the SLA?", "expected_source": "tidewater_sync_faq.md", "must_contain": ["10%"]},
+  {"id": "sec-lost-laptop", "question": "How quickly do I have to report a lost laptop?", "expected_source": "it_security_policy.txt", "must_contain": ["1 hour"]},
+  {"id": "sec-password", "question": "What is the minimum password length?", "expected_source": "it_security_policy.txt", "must_contain": ["14"]},
+  {"id": "sec-ai-tools", "question": "Am I allowed to paste customer data into external AI tools?", "expected_source": "it_security_policy.txt", "must_contain": ["must not"]},
+  {"id": "tr-india-allowance", "question": "What is the daily meal allowance when travelling in India?", "expected_source": "travel_expense_policy.md", "must_contain": ["35"]},
+  {"id": "tr-business-class", "question": "When can I fly business class?", "expected_source": "travel_expense_policy.md", "must_contain": ["8 hours"]},
+  {"id": "tr-expense-deadline", "question": "What is the deadline for submitting expenses?", "expected_source": "travel_expense_policy.md", "must_contain": ["30 days"]},
+  {"id": "oos-capital", "question": "What is the capital of Australia?", "expected_source": null},
+  {"id": "oos-ceo", "question": "Who is the CEO of Kestrel Labs?", "expected_source": null},
+  {"id": "oos-pension", "question": "Does the company offer pension or 401(k) matching?", "expected_source": null},
+  {"id": "oos-vpn", "question": "How do I configure the VPN on Linux?", "expected_source": null}
+]
